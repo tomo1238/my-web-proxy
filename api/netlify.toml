@@ -1,1 +1,8 @@
+[build]
+  functions = "api"
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/index"
+  status = 200
 
